@@ -21,7 +21,7 @@ function App() {
   }, [])
 
   async function reviewCode() {
-    const response = await axios.post('http://localhost:3000/ai/get-review', { code })
+    const response = await axios.post('http://ai-code-reviewer-production-b4c0.up.railway.app/ai/get-review', { code }) //
     setReview(response.data)
   }
 
